@@ -1,0 +1,43 @@
+{
+  "random_seed": 1234,
+  "device": "auto",
+  "data": {
+    "dataset": "fashion_mnist",
+    "val_fraction": 0.1,
+    "test_fraction": 0.1,
+    "max_train_size": 30000,
+    "download_dir": "data/fashion_mnist_raw",
+    "allow_fallback": true
+  },
+  "model": {
+    "seeds": [0, 1, 2],
+    "epochs": 8,
+    "batch_size": 256,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "patience": 3,
+    "lr_factor": 0.5,
+    "lr_patience": 2,
+    "hidden_dims": [256, 128],
+    "rf_n_estimators": 200,
+    "rf_max_depth": null,
+    "lr_max_iter": 200
+  },
+  "calibration": {
+    "n_bins": 15,
+    "strategy": "equal_width",
+    "methods": ["uncalibrated", "temperature", "isotonic"]
+  },
+  "shift": {
+    "severities": [1, 2, 3, 4, 5],
+    "corruption_types": [
+      "gaussian_noise",
+      "brightness",
+      "contrast",
+      "gaussian_blur",
+      "pixel_dropout"
+    ],
+    "ood_corruption": "gaussian_blur",
+    "ood_severity": 5
+  }
+}

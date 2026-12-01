@@ -1,0 +1,9 @@
+# Core numerical and machine-learning dependencies
+numpy>=1.26,<3.0
+scipy>=1.11,<2.0
+scikit-learn>=1.4,<2.0
+pandas>=2.1,<4.0
+matplotlib>=3.8,<4.0
+
+# CPU PyTorch is sufficient; install a CUDA-specific wheel separately if needed.
+torch>=2.2,<3.0

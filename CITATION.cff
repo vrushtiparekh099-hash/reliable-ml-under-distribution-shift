@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Reliable ML Under Distribution Shift"
+authors:
+  - family-names: Parekh
+    given-names: Vrushti
+version: 1.0.0
+date-released: 2026-12-01
+type: software
+license: MIT

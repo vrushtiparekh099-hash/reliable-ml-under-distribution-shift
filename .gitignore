@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Downloaded datasets and generated experiment artifacts
+# Keep raw datasets out of Git; the pipeline downloads them when needed.
+data/fashion_mnist_raw/
+results/results.json
+results/plots/
+results/*.pkl
+results/*.log
+results/run_log.txt
+
+# Editors / operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+/reliable-ml-under-distribution-shift/
+.git-sha1-backup/
